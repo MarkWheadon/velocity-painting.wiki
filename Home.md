@@ -6,8 +6,8 @@ It has some effect when used with opaque filaments but works best with transluce
 #News
 
 Look for posts on Velocity Painting with the hashtag #VelocityPainting
-[on Twitter](https://twitter.com/search?q=%23VelocityPainting)
-and [on Google+](https://plus.google.com/s/%23VelocityPainting/top).
+[on Google+](https://plus.google.com/s/%23VelocityPainting/top)
+and [Twitter](https://twitter.com/search?q=%23VelocityPainting).
 
 #Showcase
 
