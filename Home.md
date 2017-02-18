@@ -3,6 +3,12 @@ VelocityPainting is a technique that varies the print speed (but not the tempera
 
 It has some effect when used with opaque filaments but works best with translucent PLA.
 
+#News
+
+Look for posts on Velocity Painting with the hashtag #VelocityPainting
+[on Twitter](https://twitter.com/search?q=%23VelocityPainting)
+and [on Google+](https://plus.google.com/s/%23VelocityPainting/top).
+
 #Showcase
 
 Here are some examples of #VelocityPainting in action.
